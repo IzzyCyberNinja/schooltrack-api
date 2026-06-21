@@ -15,6 +15,16 @@ from .routers import (
 # Create all tables
 Base.metadata.create_all(bind=engine)
 
+# Seed admin superuser (no-op if already present)
+def _seed_admin():
+    try:
+        from seed_admin import seed_admin_user
+        seed_admin_user()
+    except Exception as exc:
+        print(f'[seed_admin] Warning: {exc}')
+
+_seed_admin()
+
 # Pre-warm the ML model at startup
 def _warm_ml():
     try:
