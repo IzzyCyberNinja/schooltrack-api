@@ -9,15 +9,15 @@ class Settings(BaseSettings):
     ALGORITHM: str = 'HS256'
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 1440
 
-    ANTHROPIC_API_KEY: str = ''
+    ANTHROPIC_API_KEY: str = '***REMOVED_ANTHROPIC_KEY***'
 
     # Resend email API
-    RESEND_API_KEY: str = ''
+    RESEND_API_KEY: str = '***REMOVED_RESEND_KEY***'
     # Sender shown to recipients. Must be a verified domain in Resend.
     # Use "onboarding@resend.dev" for testing (Resend's shared test domain).
-    EMAILS_FROM: str = 'ScholarTrack AI <onboarding@resend.dev>'
+    EMAILS_FROM: str = 'onboarding@scholartrack.ai'
 
-    CORS_ORIGINS: str = 'http://localhost:5173,http://localhost:3000'
+    CORS_ORIGINS: str = 'http://localhost:5173,http://localhost:3000,https://scholartrack-frontend-klef.onrender.com'
 
     def get_cors_origins(self) -> List[str]:
         return [o.strip() for o in self.CORS_ORIGINS.split(',')]
