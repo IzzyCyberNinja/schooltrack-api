@@ -213,7 +213,7 @@ def seed():
 
         # ── Admin user ───────────────────────────────────────────────────
         admin_user = User(
-            email         = 'admin@bowen.edu.ng',
+            email         = 'super@bowen.edu.ng',
             password_hash = hash_password('Admin@123'),
             role          = 'admin',
             first_name    = 'System',
