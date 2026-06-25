@@ -1,1 +1,2 @@
-nothing to see here, just musing and beefin
+# SCHOLAR TRACK AI
+- Predict students scores and recommendation
