@@ -4,9 +4,9 @@ from typing import List
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file='.env', extra='ignore')
 
-    DATABASE_URL: str = 'postgresql://edupredit_user:edupredit_password@localhost:5432/edupredit_db'
+    DATABASE_URL: str = None
     SECRET_KEY: str = None
-    ALGORITHM: str = 'HS256'
+    ALGORITHM: str = None
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 1440
 
     ANTHROPIC_API_KEY: str = None
@@ -15,7 +15,7 @@ class Settings(BaseSettings):
     RESEND_API_KEY: str = None
     # Sender shown to recipients. Must be a verified domain in Resend.
     # Use "onboarding@resend.dev" for testing (Resend's shared test domain).
-    EMAILS_FROM: str = 'onboarding@scholartrack.ai'
+    EMAILS_FROM: str = None
 
     CORS_ORIGINS: str = None
 
