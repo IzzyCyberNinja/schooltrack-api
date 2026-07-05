@@ -8,15 +8,12 @@ class Settings(BaseSettings):
     SECRET_KEY: str = None
     ALGORITHM: str = None
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 1440
-
     ANTHROPIC_API_KEY: str = None
-
     # Resend email API
     RESEND_API_KEY: str = None
     # Sender shown to recipients. Must be a verified domain in Resend.
     # Use "onboarding@resend.dev" for testing (Resend's shared test domain).
     EMAILS_FROM: str = None
-
     CORS_ORIGINS: str = None
 
     def get_cors_origins(self) -> List[str]:
